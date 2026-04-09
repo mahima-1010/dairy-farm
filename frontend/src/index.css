@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@keyframes fadeLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeRight {
+  from {
+    opacity: 0;
+    transform: translateX(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.animate-fadeLeft {
+  animation: fadeLeft 0.6s ease-out forwards;
+}
+
+.animate-fadeRight {
+  animation: fadeRight 0.6s ease-out forwards;
+}
+@keyframes slowZoom {
+  0% { transform: scale(1); }
+  100% { transform: scale(1.08); }
+}
+/* REVEAL ANIMATION */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.9s ease;
+}
+.reveal-active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* CARD HOVER PREMIUM */
+.premium-card {
+  transition: all 0.4s ease;
+}
+.premium-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 25px 60px rgba(0, 80, 40, 0.25);
+}
+
+/* IMAGE SMOOTH */
+.img-smooth {
+  transition: transform 0.8s ease;
+}
+.img-smooth:hover {
+  transform: scale(1.05);
+}
